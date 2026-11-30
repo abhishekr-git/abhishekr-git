@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title description">
-  <title id="title">Abhishek R · Computer Science</title>
+  <title id="title">Abhishek R · Builder</title>
   <desc id="description">A black hole framed by an amber accretion disk in a field of blue stars.</desc>
   <defs>
     <linearGradient id="space" x2="1" y2=".64"><stop stop-color="#101223"/><stop offset=".55" stop-color="#101426"/><stop offset="1" stop-color="#14101e"/></linearGradient>
@@ -346,6 +346,6 @@
     </g>
     <text x="58" y="158" fill="#f8f5ee" font-family="Georgia, 'Times New Roman', serif" font-size="84" letter-spacing="-3.8">Abhishek R</text>
     <path d="M61 195h28" fill="none" stroke="#ffc887" stroke-width="2"/>
-    <text x="103" y="201" fill="#dcdfee" font-family="Verdana, Arial, sans-serif" font-size="19" letter-spacing="3">COMPUTER SCIENCE</text>
+    <text x="103" y="201" fill="#dcdfee" font-family="Verdana, Arial, sans-serif" font-size="19" letter-spacing="3">BUILDER</text>
   </g>
 </svg>
