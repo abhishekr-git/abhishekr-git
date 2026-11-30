@@ -1,4 +1,4 @@
-![Abhishek R · Computer Science. An animated black hole with a luminous accretion disk.](./assets/black-hole.svg)
+![Abhishek R · Builder. An animated black hole with a luminous accretion disk.](./assets/black-hole.svg)
 
 I’m a B.Tech computer science student at the College of Engineering Karunagappally.
 
