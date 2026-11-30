@@ -1,17 +1,13 @@
-# Hi, I’m Abhishek.
+![Abhishek R · Kerala, India. A canoe on the backwaters at dusk.](./assets/backwaters.svg)
 
-I’m a B.Tech computer science student at the College of Engineering Karunagappally in Kerala. I build for the web, from tools for my campus to games that make software concepts playable.
+I’m a B.Tech computer science student at the College of Engineering Karunagappally. I build web apps for my campus and like finding playful ways to explain how software works.
 
 ### Selected projects
 
 **[BhootTrace](https://github.com/abhishekr-git/BhootTrace)**  
-A 3D mystery set in a Kerala guesthouse. You sign the guestbook, the bell stays silent, and a missing server confirmation becomes the clue to a haunting.  
+You sign a guestbook in Kerala. The entry is saved, but the bell never rings. This 3D mystery lets you investigate what happens when a server’s confirmation goes missing.  
 `Three.js` · `Python` · `SQLite`
 
 **[Aarambh 4.0](https://github.com/abhishekr-git/aarambh4.0)**  
-The event guide for my college’s tech festival. Students can browse events, check the day’s schedule, and find registration details from their phones.  
+A mobile guide to my college’s tech festival. Students can find an event, check when it starts, and open registration from the same page.  
 `Next.js` · `React` · `TypeScript`
-
----
-
-Outside of code, I play film music on the flute.
