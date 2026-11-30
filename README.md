@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I’m Abhishek.
 
-<!--
-**abhishekr-git/abhishekr-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a B.Tech computer science student at the College of Engineering Karunagappally in Kerala. I build for the web, from tools for my campus to games that make software concepts playable.
 
-Here are some ideas to get you started:
+### Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[BhootTrace](https://github.com/abhishekr-git/BhootTrace)**  
+A 3D mystery set in a Kerala guesthouse. You sign the guestbook, the bell stays silent, and a missing server confirmation becomes the clue to a haunting.  
+`Three.js` · `Python` · `SQLite`
+
+**[Aarambh 4.0](https://github.com/abhishekr-git/aarambh4.0)**  
+The event guide for my college’s tech festival. Students can browse events, check the day’s schedule, and find registration details from their phones.  
+`Next.js` · `React` · `TypeScript`
+
+---
+
+Outside of code, I play film music on the flute.
